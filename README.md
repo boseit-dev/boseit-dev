@@ -22,19 +22,19 @@ I'm Aarush, an independent game developer in Australia and the creator of **[Bos
 <td width="25%" valign="top"><a href="https://dispatch911.vercel.app"><img src="assets/dispatch-911.jpg" alt="DISPATCH 911 screenshot" width="100%"></a><br>
 <b>DISPATCH 911</b> · v1.2.2 · Windows and macOS<br>
 <sub>A 911 emergency dispatch simulator. Answer calls and send police, fire and ambulance crews across a 3D city.</sub><br>
-<a href="https://dispatch911.vercel.app">Website</a> · <a href="https://dispatch911.vercel.app/download">Download</a> · <a href="https://www.youtube.com/watch?v=qZ9cyhOJ20Y">Trailer</a> · <a href="https://github.com/boseit-dev/dispatch-911-game">Showcase</a></td>
+<a href="https://dispatch911.vercel.app">Website</a> · <a href="https://dispatch911.vercel.app/download">Download</a> · <a href="https://www.youtube.com/watch?v=qZ9cyhOJ20Y">Trailer</a></td>
 <td width="25%" valign="top"><a href="https://nightshiftgame.vercel.app"><img src="assets/night-shift.jpg" alt="Night Shift screenshot" width="100%"></a><br>
 <b>Night Shift</b> · v1.1.3 · Windows and macOS<br>
 <sub>A first-person psychological horror game. Work seven night shifts alone at a gas-station store.</sub><br>
-<a href="https://nightshiftgame.vercel.app">Website</a> · <a href="https://nightshiftgame.vercel.app/download">Download</a> · <a href="https://www.youtube.com/watch?v=3zZekfPKW8A">Trailer</a> · <a href="https://github.com/boseit-dev/night-shift-game">Showcase</a></td>
+<a href="https://nightshiftgame.vercel.app">Website</a> · <a href="https://nightshiftgame.vercel.app/download">Download</a> · <a href="https://www.youtube.com/watch?v=3zZekfPKW8A">Trailer</a></td>
 <td width="25%" valign="top"><a href="https://rigsmithgame.vercel.app"><img src="assets/rigsmith.jpg" alt="RIGSMITH screenshot" width="100%"></a><br>
 <b>RIGSMITH</b> · v1.0.1 · Windows and macOS<br>
 <sub>A PC building and repair simulator. Assemble, cable and test PCs, and grow a garage into a business.</sub><br>
-<a href="https://rigsmithgame.vercel.app">Website</a> · <a href="https://rigsmithgame.vercel.app/download">Download</a> · <a href="https://www.youtube.com/watch?v=xcRG-JfKT2o">Trailer</a> · <a href="https://github.com/boseit-dev/rigsmith-game">Showcase</a></td>
+<a href="https://rigsmithgame.vercel.app">Website</a> · <a href="https://rigsmithgame.vercel.app/download">Download</a> · <a href="https://www.youtube.com/watch?v=xcRG-JfKT2o">Trailer</a></td>
 <td width="25%" valign="top"><a href="https://lanternandloaf.vercel.app"><img src="assets/lantern-and-loaf.jpg" alt="Lantern & Loaf screenshot" width="100%"></a><br>
 <b>Lantern & Loaf</b> · v1.1.2 · Windows and macOS<br>
 <sub>A cosy, story-led magical bakery adventure. Bake 22 recipes and bring light back to Bellwater.</sub><br>
-<a href="https://lanternandloaf.vercel.app">Website</a> · <a href="https://lanternandloaf.vercel.app/#download">Download</a> · <a href="https://www.youtube.com/watch?v=GqIQDLED6UU">Trailer</a> · <a href="https://github.com/boseit-dev/lantern-and-loaf-game">Showcase</a></td>
+<a href="https://lanternandloaf.vercel.app">Website</a> · <a href="https://lanternandloaf.vercel.app/#download">Download</a> · <a href="https://www.youtube.com/watch?v=GqIQDLED6UU">Trailer</a></td>
 </tr>
 </table>
 
