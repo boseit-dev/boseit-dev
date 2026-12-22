@@ -11,7 +11,7 @@ I'm Aarush, an independent game developer in Australia and the creator of **[Bos
 <sub>A Formula-style racing game with 24 circuits, a driver career, live commentary and a race engineer.</sub><br>
 <a href="https://grandapex.vercel.app">Website</a> · <a href="https://grandapex.vercel.app/download">Download</a> · <a href="https://boseit.itch.io/grand-apex">itch.io</a> · <a href="https://www.youtube.com/watch?v=9a8GVY7MR1c">Trailer</a> · <a href="https://github.com/boseit-dev/grand-apex-game">Showcase</a></td>
 <td width="50%" valign="top"><a href="https://cookfaster.vercel.app"><img src="assets/cookfaster.jpg" alt="CookFaster: A chaotic co-op cooking party game for 1 to 10 chefs, played locally or online." width="100%"></a><br>
-<b>CookFaster</b> · v<!-- sync:version:cookfaster -->2.0.4<!-- /sync --> · Windows and macOS<br>
+<b>CookFaster</b> · v<!-- sync:version:cookfaster -->2.0.5<!-- /sync --> · Windows and macOS<br>
 <sub>A chaotic co-op cooking party game for 1 to 10 chefs, played locally or online.</sub><br>
 <a href="https://cookfaster.vercel.app">Website</a> · <a href="https://cookfaster.vercel.app/download">Download</a> · <a href="https://boseit.itch.io/cookfaster">itch.io</a> · <a href="https://www.youtube.com/watch?v=lv5c1df4Bm0">Trailer</a> · <a href="https://github.com/boseit-dev/cookfaster-game">Showcase</a></td>
 </tr>
