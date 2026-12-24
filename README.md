@@ -41,7 +41,6 @@ Downloads come from [boseit-builds](https://github.com/boseit-dev/boseit-builds/
 
 ## Other projects
 
-- **[Lumora](https://lumora-companions.vercel.app)**: A desktop AI companion with a 3D character you talk to by voice (18+). _Released_
 - **[Boseit Games](https://boseitgames.vercel.app)**: The studio website, with the shared Boseit Account for every game. _Live_
 - **[Portfolio](https://aarushsportfolio.vercel.app)**: My projects, achievements and journey. _Live_
 - **[CodeLagoon](https://codelagoon.vercel.app)**: A free school for learning to code. _Live_
@@ -59,7 +58,7 @@ Downloads come from [boseit-builds](https://github.com/boseit-dev/boseit-builds/
 - Released six games for Windows and macOS, each with its own website and automatic updates
 - Released CookFaster 2.0 (December 2026): 116 dishes, 33 Story Mode levels, online play for up to ten chefs with voice chat
 - Designed the Boseit Account: one sign-in and cloud saves shared across the games
-- Shipped AI features in three products: Grand Apex's race engineer, Lumora and MathsExpress's Cappy
+- Shipped AI features in two products: Grand Apex's race engineer and MathsExpress's Cappy
 - Australian Business Week 2026: first place overall with my team
 
 ## Technologies used in my projects
