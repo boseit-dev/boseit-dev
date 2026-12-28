@@ -73,4 +73,4 @@ What my projects are built with. I'm still learning, so read this as experience 
 
 ## Links
 
-[Boseit Games](https://boseitgames.vercel.app) · [Portfolio](https://aarushsportfolio.vercel.app) · [YouTube](https://www.youtube.com/@BoseitStudio) · [itch.io](https://boseit.itch.io) · [Reddit](https://www.reddit.com/user/Boseit711) · [Support](https://boseitgames.vercel.app/support)
+[Boseit Games](https://boseitgames.vercel.app) · [Portfolio](https://aarushsportfolio.vercel.app) · [YouTube](https://www.youtube.com/channel/UC57UUKGIMP1VbLgNTg5evRw) · [itch.io](https://boseit.itch.io) · [Reddit](https://www.reddit.com/user/Boseit711) · [Support](https://boseitgames.vercel.app/support)
