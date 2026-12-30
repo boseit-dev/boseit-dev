@@ -1,6 +1,6 @@
-<p align="center"><img src="assets/banner.jpg" alt="Aarush Boseit, independent game developer and creator of Boseit Games" width="100%"></p>
+<p align="center"><img src="assets/banner.jpg" alt="Aarush Boseit, independent game developer and creator of Boseit Studio" width="100%"></p>
 
-I'm Aarush, an independent game developer in Australia and the creator of **[Boseit Games](https://boseitgames.vercel.app)**. I build games, applications and websites while learning software engineering and AI. Every game is free, runs on Windows and macOS, and updates itself.
+I'm Aarush, an independent game developer in Australia and the creator of **[Boseit Studio](https://boseitstudio.vercel.app)**. I build games, applications and websites while learning software engineering and AI. Every game is free, runs on Windows and macOS, and updates itself.
 
 ## Featured games
 
@@ -41,10 +41,8 @@ Downloads come from [boseit-builds](https://github.com/boseit-dev/boseit-builds/
 
 ## Other projects
 
-- **[Boseit Games](https://boseitgames.vercel.app)**: The studio website, with the shared Boseit Account for every game. _Live_
+- **[Boseit Studio](https://boseitstudio.vercel.app)**: The studio website, with the shared Boseit Account for every game. _Live_
 - **[Portfolio](https://aarushsportfolio.vercel.app)**: My projects, achievements and journey. _Live_
-- **[CodeLagoon](https://codelagoon.vercel.app)**: A free school for learning to code. _Live_
-- **[BoseitChess](https://boseitchess.vercel.app)**: Chess lessons, game analysis and imports. _In development (paused)_
 - **[MathsExpress 2.0](https://aarushsportfolio.vercel.app/projects/mathsexpress)**: A maths learning platform for NSW students and teachers. _In development_
 
 ## Currently building
@@ -73,4 +71,4 @@ What my projects are built with. I'm still learning, so read this as experience 
 
 ## Links
 
-[Boseit Games](https://boseitgames.vercel.app) · [Portfolio](https://aarushsportfolio.vercel.app) · [YouTube](https://www.youtube.com/channel/UC57UUKGIMP1VbLgNTg5evRw) · [itch.io](https://boseit.itch.io) · [Reddit](https://www.reddit.com/user/Boseit711) · [Support](https://boseitgames.vercel.app/support)
+[Boseit Studio](https://boseitstudio.vercel.app) · [Portfolio](https://aarushsportfolio.vercel.app) · [YouTube](https://www.youtube.com/channel/UC57UUKGIMP1VbLgNTg5evRw) · [itch.io](https://boseit.itch.io) · [Reddit](https://www.reddit.com/user/Boseit711) · [Support](https://boseitstudio.vercel.app/support)
