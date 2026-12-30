@@ -7,7 +7,7 @@ I'm Aarush, an independent game developer in Australia and the creator of **[Bos
 <table>
 <tr>
 <td width="50%" valign="top"><a href="https://grandapex.vercel.app"><img src="assets/grand-apex.jpg" alt="Grand Apex: A Formula-style racing game with 24 circuits, a driver career, live commentary and a race engineer." width="100%"></a><br>
-<b>Grand Apex</b> · v<!-- sync:version:grand-apex -->1.8.8<!-- /sync --> · Windows and macOS<br>
+<b>Grand Apex</b> · v<!-- sync:version:grand-apex -->2.0.1<!-- /sync --> · Windows and macOS<br>
 <sub>A Formula-style racing game with 24 circuits, a driver career, live commentary and a race engineer.</sub><br>
 <a href="https://grandapex.vercel.app">Website</a> · <a href="https://grandapex.vercel.app/download">Download</a> · <a href="https://boseit.itch.io/grand-apex">itch.io</a> · <a href="https://www.youtube.com/watch?v=spRPAalK7XM">Trailer</a> · <a href="https://github.com/boseit-dev/grand-apex-game">Showcase</a></td>
 <td width="50%" valign="top"><a href="https://cookfaster.vercel.app"><img src="assets/cookfaster.jpg" alt="CookFaster: A chaotic co-op cooking party game for 1 to 10 chefs, played locally or online." width="100%"></a><br>
@@ -47,13 +47,13 @@ Downloads come from [boseit-builds](https://github.com/boseit-dev/boseit-builds/
 
 ## Currently building
 
-- **Grand Apex 2.0**: a major update, in testing
 - **ZERO CHANCES**: a tactical shooter in Unreal Engine 5
 - **MathsExpress 2.0**: phase 2 in review
 
 ## Achievements
 
 - Released six games for Windows and macOS, each with its own website and automatic updates
+- Released Grand Apex 2.0 (December 2026): race weekends, a Driving Academy, daily challenges and ranked online races
 - Released CookFaster 2.0 (December 2026): 116 dishes, 33 Story Mode levels, online play for up to ten chefs with voice chat
 - Designed the Boseit Account: one sign-in and cloud saves shared across the games
 - Shipped AI features in two products: Grand Apex's race engineer and MathsExpress's Cappy
