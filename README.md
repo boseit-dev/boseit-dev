@@ -17,7 +17,7 @@ I'm Aarush, an independent game developer in Australia and the creator of **[Bos
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://dispatch911.vercel.app"><img src="assets/dispatch-911.jpg" alt="DISPATCH 911: A 911 emergency dispatch simulator. Answer calls and send police, fire and ambulance crews across a 3D city." width="100%"></a><br>
-<b>DISPATCH 911</b> · v<!-- sync:version:dispatch-911 -->1.2.2<!-- /sync --> · Windows and macOS<br>
+<b>DISPATCH 911</b> · v<!-- sync:version:dispatch-911 -->1.2.4<!-- /sync --> · Windows and macOS<br>
 <sub>A 911 emergency dispatch simulator. Answer calls and send police, fire and ambulance crews across a 3D city.</sub><br>
 <a href="https://dispatch911.vercel.app">Website</a> · <a href="https://dispatch911.vercel.app/download">Download</a> · <a href="https://boseit.itch.io/dispatch-911">itch.io</a> · <a href="https://www.youtube.com/watch?v=0twtew_1x48">Trailer</a> · <a href="https://github.com/boseit-dev/dispatch-911-game">Showcase</a></td>
 <td width="50%" valign="top"><a href="https://nightshiftgame.vercel.app"><img src="assets/night-shift.jpg" alt="Night Shift: A first-person psychological horror game. Work seven night shifts alone at a gas-station store." width="100%"></a><br>
@@ -27,7 +27,7 @@ I'm Aarush, an independent game developer in Australia and the creator of **[Bos
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://rigsmithgame.vercel.app"><img src="assets/rigsmith.jpg" alt="RIGSMITH: A PC building and repair simulator. Assemble, cable and test PCs, and grow a garage into a business." width="100%"></a><br>
-<b>RIGSMITH</b> · v<!-- sync:version:rigsmith -->1.0.2<!-- /sync --> · Windows and macOS<br>
+<b>RIGSMITH</b> · v<!-- sync:version:rigsmith -->1.0.4<!-- /sync --> · Windows and macOS<br>
 <sub>A PC building and repair simulator. Assemble, cable and test PCs, and grow a garage into a business.</sub><br>
 <a href="https://rigsmithgame.vercel.app">Website</a> · <a href="https://rigsmithgame.vercel.app/download">Download</a> · <a href="https://boseit.itch.io/rigsmith">itch.io</a> · <a href="https://www.youtube.com/watch?v=H2DCCIOcW0I">Trailer</a> · <a href="https://github.com/boseit-dev/rigsmith-game">Showcase</a></td>
 <td width="50%" valign="top"><a href="https://lanternandloaf.vercel.app"><img src="assets/lantern-and-loaf.jpg" alt="Lantern & Loaf: A cosy, story-led magical bakery adventure. Bake 22 recipes and bring light back to Bellwater." width="100%"></a><br>
